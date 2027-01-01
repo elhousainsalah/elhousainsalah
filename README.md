@@ -16,17 +16,17 @@ I'm a Senior Operations Specialist with 8+ years across EdTech operations, manuf
 
 ## Projects (oldest to newest)
 
-Each project added a new skill on top of the one before it.
+Each project added a new skill on top of the one before it. Every repository explains the problem, how it was built step by step, and the tools used.
 
 | Year | Project | What it does | New skill it added |
 |---|---|---|---|
-| 2021 | [Field Team Performance Tracker](https://github.com/elhousainsalah/field-team-performance-tracker) | Tracks a medical field team's doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel / Google Sheets trackers and a consolidated team dashboard |
-| 2024 | [Slack & Google Colab Automation](https://github.com/elhousainsalah/slack-colab-automation) | Sends team reminders, session schedules and announcements to Slack automatically | Python (Pandas) in Google Colab, Slack integration |
-| 2025 | [Ticketing Workflow & Session Dashboard](https://github.com/elhousainsalah/ticketing-workflow) | Classifies, prioritizes and routes issues to the right team, with a session dashboard and reminders | Workflow design, routing rules and SOPs |
-| 2026 | [Attendance, Payroll & HR System](https://github.com/elhousainsalah/attendance-payroll-system) | One master staff list feeding monthly attendance and payroll, with leave rules, notes read automatically and a yearly total | Linked multi-sheet systems, HR rules and payroll logic |
-| 2026 | [Inventory & Supplier Reconciliation](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Updates stock from POS and supplies, raises low-stock alerts and reconciles supplier invoices, payments and returns | SUMIF, FILTER and LAMBDA across linked sheets |
-| 2026 | [E-commerce Product Data & Image Audit](https://github.com/elhousainsalah/product-catalog-cleanup) | Cleans a product database, settles barcodes across four sources and audits every product's hero and box images | Data quality at scale, source voting and Google Sheets AI functions |
-| 2026 | [Year-End Expenses & Sales Summary](https://github.com/elhousainsalah/year-end-expenses-summary) | Pulls suppliers, fit-out, salaries and shop payments into one yearly summary against monthly sales, with a check for every figure | Year-end close and reconciliation across systems |
+| 2021 | [Medical Field Team Tracker](https://github.com/elhousainsalah/field-team-performance-tracker) | Tracks a medical field team's doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel / Google Sheets trackers and a consolidated team dashboard |
+| 2024 | [Slack Reminders Automation](https://github.com/elhousainsalah/slack-colab-automation) | Sends team reminders, session schedules and announcements to Slack automatically | Python (Pandas) in Google Colab, Slack integration |
+| 2025 | [Issue Ticketing Workflow](https://github.com/elhousainsalah/ticketing-workflow) | Classifies, prioritizes and routes issues to the right team, with a session dashboard and reminders | Workflow design, routing rules and SOPs |
+| 2026 | [HR, Attendance & Payroll System](https://github.com/elhousainsalah/attendance-payroll-system) | One master staff list feeding monthly attendance and payroll, with leave rules, notes read automatically and a yearly total | Linked multi-sheet systems, HR rules and payroll logic |
+| 2026 | [Inventory, POS & Supplier Reconciliation](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Updates stock from POS and supplies, raises low-stock alerts and reconciles supplier invoices, payments and returns | SUMIF, FILTER and LAMBDA across linked sheets |
+| 2026 | [E-commerce Product Data, Barcode Matching & Image Audit](https://github.com/elhousainsalah/product-catalog-cleanup) | Cleans a product database, settles barcodes across four sources and audits every product's hero and box images | Data quality at scale, source voting and Google Sheets AI functions |
+| 2026 | [Year-End Close: Expenses vs Sales](https://github.com/elhousainsalah/year-end-expenses-summary) | Pulls suppliers, fit-out, salaries and shop payments into one yearly summary against monthly sales, with a check for every figure | Year-end close and reconciliation across systems |
 
 > All repositories use made-up sample data. No client or employer data is shared.
 
