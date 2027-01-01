@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Elhousain Salah Moustafa - Operations and Data Analytics" width="100%"></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/elhousain-salah-moustafa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:elhousainsalah@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <img src="https://img.shields.io/badge/Open%20to%20freelance-13807A?style=for-the-badge" alt="Open to freelance"> <img src="https://img.shields.io/badge/Cairo%2C%20Egypt-0B2545?style=for-the-badge" alt="Cairo, Egypt"></p>
+<p align="center"><a href="https://www.linkedin.com/in/elhousain-salah-moustafa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:elhousainsalah@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <img src="https://img.shields.io/badge/Open%20to%20freelance-13807A?style=for-the-badge" alt="Open to freelance"> <img src="https://img.shields.io/badge/Giza%2C%20Egypt-0B2545?style=for-the-badge" alt="Giza, Egypt"></p>
 
 ## About me
 
