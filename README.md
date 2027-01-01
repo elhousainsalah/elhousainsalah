@@ -27,17 +27,17 @@ I'm a Senior Operations Specialist with 8+ years across EdTech operations, manuf
 
 ## Projects
 
-Ordered oldest to newest: each project added a new skill on top of the one before it. Every repository explains the problem, how it was built step by step, and the tools used.
+Newest first: each project added a new skill on top of the one before it. Every repository explains the problem, how it was built step by step, and the tools used.
 
 | Year | Project | What it does | Built with |
 |:---:|---|---|---|
-| **2021** | [**Medical Field Team Tracker**](https://github.com/elhousainsalah/field-team-performance-tracker) | Doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel · Google Sheets · Dashboards |
-| **2024** | [**Slack Reminders Automation**](https://github.com/elhousainsalah/slack-colab-automation) | Daily schedules, instructor reminders and announcements sent to Slack automatically | Python · Pandas · Google Colab · Slack |
-| **2025** | [**Issue Ticketing Workflow**](https://github.com/elhousainsalah/ticketing-workflow) | Every issue routed to the right team with priority, SLA and a team dashboard | Workflow design · Google Sheets · SLA tracking |
-| **2026** | [**HR, Attendance & Payroll System**](https://github.com/elhousainsalah/attendance-payroll-system) | Daily attendance turned into net salary every month, with leave rules and a yearly total | Google Sheets · HR rules · Payroll |
-| **2026** | [**Inventory, POS & Supplier Reconciliation**](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Live stock from purchases and sales, reorder alerts and supplier balances | SUMIF · FILTER · LAMBDA |
-| **2026** | [**E-commerce Product Data & Image Audit**](https://github.com/elhousainsalah/product-catalog-cleanup) | Clean catalog, barcode matching across four sources and a full image audit | Data quality · AI functions |
 | **2026** | [**Year-End Close: Expenses vs Sales**](https://github.com/elhousainsalah/year-end-expenses-summary) | One all-formula yearly summary, with every figure checked against its source | Reconciliation · Reporting |
+| **2026** | [**E-commerce Product Data & Image Audit**](https://github.com/elhousainsalah/product-catalog-cleanup) | Clean catalog, barcode matching across four sources and a full image audit | Data quality · AI functions |
+| **2026** | [**Inventory, POS & Supplier Reconciliation**](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Live stock from purchases and sales, reorder alerts and supplier balances | SUMIF · FILTER · LAMBDA |
+| **2026** | [**HR, Attendance & Payroll System**](https://github.com/elhousainsalah/attendance-payroll-system) | Daily attendance turned into net salary every month, with leave rules and a yearly total | Google Sheets · HR rules · Payroll |
+| **2025** | [**Issue Ticketing Workflow**](https://github.com/elhousainsalah/ticketing-workflow) | Every issue routed to the right team with priority, SLA and a team dashboard | Workflow design · Google Sheets · SLA tracking |
+| **2024** | [**Slack Reminders Automation**](https://github.com/elhousainsalah/slack-colab-automation) | Daily schedules, instructor reminders and announcements sent to Slack automatically | Python · Pandas · Google Colab · Slack |
+| **2021** | [**Medical Field Team Tracker**](https://github.com/elhousainsalah/field-team-performance-tracker) | Doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel · Google Sheets · Dashboards |
 
 > All repositories use made-up sample data. No client or employer data is shared.
 
