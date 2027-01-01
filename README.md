@@ -35,7 +35,7 @@ Each project added a new skill on top of the one before it. Every repository exp
 - **Spreadsheets:** Microsoft Excel (Advanced), Google Sheets (QUERY, FILTER, LAMBDA, SUMIF, VLOOKUP), Pivot Tables, Macros
 - **Automation:** Google Apps Script, Python (Pandas), Google Colab, Slack, Apify
 - **Workspace:** Google Workspace, Notion, Microsoft Word, PowerPoint, Canva
-- **AI tools:** ChatGPT, Claude, Gemini, Microsoft Copilot
+- **AI tools:** ChatGPT, Gemini, Microsoft Copilot
 
 ## Certifications & awards
 
