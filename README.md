@@ -7,9 +7,10 @@ I'm a Senior Operations Specialist with 8+ years across EdTech operations, manuf
 ## What I build
 
 - Inventory, POS and supplier reconciliation systems in Google Sheets
-- Attendance and payroll systems: hours, overtime, absences, deductions, advances, bonuses and net salary
+- Attendance, payroll and HR systems: hours, overtime, leave rules, deductions, advances, bonuses and net salary
 - KPI dashboards and daily, weekly and monthly management reports
-- Data cleaning and standardization for product catalogs and databases
+- Data cleaning, source matching and image audits for e-commerce product catalogs
+- Year-end expense and sales summaries, reconciled back to their source sheets
 - Team communication automation with Python (Pandas), Google Colab and Slack
 - Ticketing and workflow design: issue classification, prioritization and routing
 
@@ -22,9 +23,10 @@ Each project added a new skill on top of the one before it.
 | 2021 | [Field Team Performance Tracker](https://github.com/elhousainsalah/field-team-performance-tracker) | Tracks a medical field team's doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel / Google Sheets trackers and a consolidated team dashboard |
 | 2024 | [Slack & Google Colab Automation](https://github.com/elhousainsalah/slack-colab-automation) | Sends team reminders, session schedules and announcements to Slack automatically | Python (Pandas) in Google Colab, Slack integration |
 | 2025 | [Ticketing Workflow & Session Dashboard](https://github.com/elhousainsalah/ticketing-workflow) | Classifies, prioritizes and routes issues to the right team, with a session dashboard and reminders | Workflow design, routing rules and SOPs |
-| 2026 | [Attendance & Payroll System](https://github.com/elhousainsalah/attendance-payroll-system) | Links employee records to monthly attendance sheets and calculates net salary automatically | Linked multi-sheet systems and payroll logic |
+| 2026 | [Attendance, Payroll & HR System](https://github.com/elhousainsalah/attendance-payroll-system) | One master staff list feeding monthly attendance and payroll, with leave rules, notes read automatically and a yearly total | Linked multi-sheet systems, HR rules and payroll logic |
 | 2026 | [Inventory & Supplier Reconciliation](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Updates stock from POS and supplies, raises low-stock alerts and reconciles supplier invoices, payments and returns | SUMIF, FILTER and LAMBDA across linked sheets |
-| 2026 | [Product Catalog Cleanup](https://github.com/elhousainsalah/product-catalog-cleanup) | Cleans and standardizes a product database (SKUs, sizes, brands, prices, image names) for an e-commerce launch | Data cleaning at scale with Google Sheets AI functions |
+| 2026 | [E-commerce Product Data & Image Audit](https://github.com/elhousainsalah/product-catalog-cleanup) | Cleans a product database, settles barcodes across four sources and audits every product's hero and box images | Data quality at scale, source voting and Google Sheets AI functions |
+| 2026 | [Year-End Expenses & Sales Summary](https://github.com/elhousainsalah/year-end-expenses-summary) | Pulls suppliers, fit-out, salaries and shop payments into one yearly summary against monthly sales, with a check for every figure | Year-end close and reconciliation across systems |
 
 > All repositories use made-up sample data. No client or employer data is shared.
 
