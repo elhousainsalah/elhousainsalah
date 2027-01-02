@@ -2,6 +2,8 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/elhousain-salah-moustafa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:elhousainsalah@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <img src="https://img.shields.io/badge/Open%20to%20freelance-13807A?style=for-the-badge" alt="Open to freelance"> <img src="https://img.shields.io/badge/Giza%2C%20Egypt-0B2545?style=for-the-badge" alt="Giza, Egypt"></p>
 
+<p align="center"><a href="https://elhousainsalah.github.io"><img src="https://img.shields.io/badge/Live%20portfolio%20%26%20dashboards-1F4E78?style=for-the-badge" alt="Live portfolio and dashboards"></a> <a href="https://elhousainsalah.github.io/portfolio.html"><img src="https://img.shields.io/badge/Projects%20board-13807A?style=for-the-badge" alt="Projects board"></a> <a href="https://github.com/elhousainsalah/elhousainsalah/raw/main/cv/Elhousain_Salah_Moustafa_Operations_CV.pdf"><img src="https://img.shields.io/badge/Download%20my%20CV-E8A05C?style=for-the-badge" alt="Download my CV"></a></p>
+
 ## About me
 
 I'm a Senior Operations Specialist with 8+ years across EdTech operations, manufacturing quality control, oil and gas field operations and medical field teams. I turn manual, scattered operations into clear data, dashboards and automated workflows, so managers decide faster and teams spend less time on repetitive work.
@@ -29,17 +31,17 @@ I'm a Senior Operations Specialist with 8+ years across EdTech operations, manuf
 
 Newest first: each project added a new skill on top of the one before it. Every repository explains the problem, how it was built step by step, and the tools used.
 
-| Year | Project | What it does | Built with |
-|:---:|---|---|---|
-| **2026** | [**Year-End Close: Expenses vs Sales**](https://github.com/elhousainsalah/year-end-expenses-summary) | One all-formula yearly summary, with every figure checked against its source | Reconciliation · Reporting |
-| **2026** | [**E-commerce Product Data & Image Audit**](https://github.com/elhousainsalah/product-catalog-cleanup) | Clean catalog, barcode matching across four sources and a full image audit | Data quality · AI functions |
-| **2026** | [**Inventory, POS & Supplier Reconciliation**](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Live stock from purchases and sales, reorder alerts and supplier balances | SUMIF · FILTER · LAMBDA |
-| **2026** | [**HR, Attendance & Payroll System**](https://github.com/elhousainsalah/attendance-payroll-system) | Daily attendance turned into net salary every month, with leave rules and a yearly total | Google Sheets · HR rules · Payroll |
-| **2025** | [**Issue Ticketing Workflow**](https://github.com/elhousainsalah/ticketing-workflow) | Every issue routed to the right team with priority, SLA and a team dashboard | Workflow design · Google Sheets · SLA tracking |
-| **2024** | [**Slack Reminders Automation**](https://github.com/elhousainsalah/slack-colab-automation) | Daily schedules, instructor reminders and announcements sent to Slack automatically | Python · Pandas · Google Colab · Slack |
-| **2021** | [**Medical Field Team Tracker**](https://github.com/elhousainsalah/field-team-performance-tracker) | Doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel · Google Sheets · Dashboards |
+| Year | Project | What it does | Built with | Dashboards |
+|:---:|---|---|---|:---:|
+| **2026** | [**Year-End Close: Expenses vs Sales**](https://github.com/elhousainsalah/year-end-expenses-summary) | One all-formula yearly summary, with every figure checked against its source | Reconciliation · Reporting | [Sample](https://elhousainsalah.github.io/p/year-end/) · [Try it](https://elhousainsalah.github.io/p/year-end/try.html) |
+| **2026** | [**E-commerce Product Data & Image Audit**](https://github.com/elhousainsalah/product-catalog-cleanup) | Clean catalog, barcode matching across four sources and a full image audit | Data quality · AI functions | [Sample](https://elhousainsalah.github.io/p/catalog/) · [Try it](https://elhousainsalah.github.io/p/catalog/try.html) |
+| **2026** | [**Inventory, POS & Supplier Reconciliation**](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Live stock from purchases and sales, reorder alerts and supplier balances | SUMIF · FILTER · LAMBDA | [Sample](https://elhousainsalah.github.io/p/inventory/) · [Try it](https://elhousainsalah.github.io/p/inventory/try.html) |
+| **2026** | [**HR, Attendance & Payroll System**](https://github.com/elhousainsalah/attendance-payroll-system) | Daily attendance turned into net salary every month, with leave rules and a yearly total | Google Sheets · HR rules · Payroll | [Sample](https://elhousainsalah.github.io/p/hr-payroll/) · [Try it](https://elhousainsalah.github.io/p/hr-payroll/try.html) |
+| **2025** | [**Issue Ticketing Workflow**](https://github.com/elhousainsalah/ticketing-workflow) | Every issue routed to the right team with priority, SLA and a team dashboard | Workflow design · Google Sheets · SLA tracking | [Sample](https://elhousainsalah.github.io/p/ticketing/) · [Try it](https://elhousainsalah.github.io/p/ticketing/try.html) |
+| **2024** | [**Slack Reminders Automation**](https://github.com/elhousainsalah/slack-colab-automation) | Daily schedules, instructor reminders and announcements sent to Slack automatically | Python · Pandas · Google Colab · Slack | [Sample](https://elhousainsalah.github.io/p/slack-reminders/) · [Try it](https://elhousainsalah.github.io/p/slack-reminders/try.html) |
+| **2021** | [**Medical Field Team Tracker**](https://github.com/elhousainsalah/field-team-performance-tracker) | Doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel · Google Sheets · Dashboards | [Sample](https://elhousainsalah.github.io/p/field-team/) · [Try it](https://elhousainsalah.github.io/p/field-team/try.html) |
 
-> All repositories use made-up sample data. No client or employer data is shared.
+> Every project has two live dashboards: a sample with filters, and a try-it-yourself version where you change the rules and the numbers recalculate. All repositories use made-up sample data. No client or employer data is shared.
 
 ## Tools
 
