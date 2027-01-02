@@ -30,7 +30,7 @@ Newest first. Click a card to open its live dashboard, or see [every project in 
 
 ## Certifications and awards
 
-| | |
+| Certificate or award | Issued by and date |
 |---|---|
 | **Top iSchool Operations Specialist 2025** | iSchool award from the Head of Operations, Mar 2026 |
 | **Learning Data Analytics: 1 Foundations** | LinkedIn Learning, Feb 2026 |
@@ -46,7 +46,7 @@ Newest first. Click a card to open its live dashboard, or see [every project in 
 
 ## Education and languages
 
-| | |
+| Item | Details |
 |---|---|
 | **B.Sc. in Chemistry** | Suez Canal University, Feb 2020. Graduation project graded Excellent |
 | **Languages** | Arabic (native), English (professional working proficiency) |
