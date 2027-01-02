@@ -8,46 +8,23 @@
 
 I'm a Senior Operations Specialist with 8+ years across EdTech operations, manufacturing quality control, oil and gas field operations and medical field teams. I turn manual, scattered operations into clear data, dashboards and automated workflows, so managers decide faster and teams spend less time on repetitive work.
 
-## At a glance
+## Dashboard
 
-| 8+ years | 500K+ learners | 80% | Top Operations Specialist 2025 |
-|:---:|:---:|:---:|:---:|
-| in operations across 4 industries | supported in daily EdTech operations | less manual reporting through automation | award at iSchool |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/kpis-dark.svg"><img src="assets/dash/kpis-light.svg" alt="8+ years in operations, 500K+ learners supported, 80% less manual reporting, 7 projects, 34 problems solved" width="100%"></picture>
 
-<sub>All figures are from my CV.</sub>
+<table><tr><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/fields-dark.svg"><img src="assets/dash/fields-light.svg" alt="Projects by field: Operations 4, Data Analysis 2, Automation 1" width="100%"></picture></td><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/problems-dark.svg"><img src="assets/dash/problems-light.svg" alt="Problems solved per project" width="100%"></picture></td></tr></table>
 
-## What I build
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/timeline-dark.svg"><img src="assets/dash/timeline-light.svg" alt="Timeline of projects from 2021 to 2026" width="100%"></picture>
 
-| | |
-|---|---|
-| **Operations systems** | Inventory, POS and supplier reconciliation; attendance, payroll and HR systems |
-| **Dashboards and reports** | KPI dashboards and daily, weekly and monthly management reports |
-| **Data quality** | Cleaning, standardizing and matching product and business data across sources |
-| **Automation** | Team reminders and announcements with Python (Pandas), Google Colab and Slack |
-| **Workflow design** | Ticketing, routing rules, SLAs and SOPs |
-| **Year-end close** | Expense and sales summaries reconciled back to their source sheets |
+<sub>Figures come from my CV and from the projects themselves. Every project runs on made-up demo data.</sub>
 
 ## Projects
 
-Newest first: each project added a new skill on top of the one before it. Every repository explains the problem, how it was built step by step, and the tools used.
+Newest first. Click a card to open its live dashboard, or see [every project in one board](https://github.com/users/elhousainsalah/projects/1) and [the portfolio site](https://elhousainsalah.github.io).
 
-| Year | Project | What it does | Built with | Dashboards |
-|:---:|---|---|---|:---:|
-| **2026** | [**Year-End Close: Expenses vs Sales**](https://github.com/elhousainsalah/year-end-expenses-summary) | One all-formula yearly summary, with every figure checked against its source | Reconciliation · Reporting | [Sample](https://elhousainsalah.github.io/p/year-end/) · [Try it](https://elhousainsalah.github.io/p/year-end/try.html) |
-| **2026** | [**E-commerce Product Data & Image Audit**](https://github.com/elhousainsalah/product-catalog-cleanup) | Clean catalog, barcode matching across four sources and a full image audit | Data quality · AI functions | [Sample](https://elhousainsalah.github.io/p/catalog/) · [Try it](https://elhousainsalah.github.io/p/catalog/try.html) |
-| **2026** | [**Inventory, POS & Supplier Reconciliation**](https://github.com/elhousainsalah/inventory-supplier-reconciliation) | Live stock from purchases and sales, reorder alerts and supplier balances | SUMIF · FILTER · LAMBDA | [Sample](https://elhousainsalah.github.io/p/inventory/) · [Try it](https://elhousainsalah.github.io/p/inventory/try.html) |
-| **2026** | [**HR, Attendance & Payroll System**](https://github.com/elhousainsalah/attendance-payroll-system) | Daily attendance turned into net salary every month, with leave rules and a yearly total | Google Sheets · HR rules · Payroll | [Sample](https://elhousainsalah.github.io/p/hr-payroll/) · [Try it](https://elhousainsalah.github.io/p/hr-payroll/try.html) |
-| **2025** | [**Issue Ticketing Workflow**](https://github.com/elhousainsalah/ticketing-workflow) | Every issue routed to the right team with priority, SLA and a team dashboard | Workflow design · Google Sheets · SLA tracking | [Sample](https://elhousainsalah.github.io/p/ticketing/) · [Try it](https://elhousainsalah.github.io/p/ticketing/try.html) |
-| **2024** | [**Slack Reminders Automation**](https://github.com/elhousainsalah/slack-colab-automation) | Daily schedules, instructor reminders and announcements sent to Slack automatically | Python · Pandas · Google Colab · Slack | [Sample](https://elhousainsalah.github.io/p/slack-reminders/) · [Try it](https://elhousainsalah.github.io/p/slack-reminders/try.html) |
-| **2021** | [**Medical Field Team Tracker**](https://github.com/elhousainsalah/field-team-performance-tracker) | Doctor segmentation (A-D), visit plans, pharmacy stock and targets in one team dashboard | Excel · Google Sheets · Dashboards | [Sample](https://elhousainsalah.github.io/p/field-team/) · [Try it](https://elhousainsalah.github.io/p/field-team/try.html) |
+<table><tr><td width="50%"><a href="https://elhousainsalah.github.io/p/year-end/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/card-year-end-dark.svg"><img src="assets/dash/card-year-end-light.svg" alt="Year-End Close: Expenses vs Sales: Checks caught 4 to 10 figures fixed before closing" width="100%"></picture></a></td><td width="50%"><a href="https://elhousainsalah.github.io/p/catalog/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/card-catalog-dark.svg"><img src="assets/dash/card-catalog-light.svg" alt="E-commerce Product Data & Image Audit: Every product matched, verified and complete before going live" width="100%"></picture></a></td></tr><tr><td width="50%"><a href="https://elhousainsalah.github.io/p/inventory/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/card-inventory-dark.svg"><img src="assets/dash/card-inventory-light.svg" alt="Inventory, POS & Supplier Reconciliation: Supplier balances: a full day to about an hour" width="100%"></picture></a></td><td width="50%"><a href="https://elhousainsalah.github.io/p/hr-payroll/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/card-hr-payroll-dark.svg"><img src="assets/dash/card-hr-payroll-light.svg" alt="HR, Attendance & Payroll System: Month-end payroll: about two days to under an hour" width="100%"></picture></a></td></tr><tr><td width="50%"><a href="https://elhousainsalah.github.io/p/ticketing/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/card-ticketing-dark.svg"><img src="assets/dash/card-ticketing-light.svg" alt="Issue Ticketing Workflow: Response 80% faster (5 minutes to 1) with 100% uptime" width="100%"></picture></a></td><td width="50%"><a href="https://elhousainsalah.github.io/p/slack-reminders/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/card-slack-reminders-dark.svg"><img src="assets/dash/card-slack-reminders-light.svg" alt="Slack Reminders Automation: Sending time: about 5 minutes to 1 minute or less" width="100%"></picture></a></td></tr><tr><td width="50%"><a href="https://elhousainsalah.github.io/p/field-team/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/card-field-team-dark.svg"><img src="assets/dash/card-field-team-light.svg" alt="Medical Field Team Tracker: 92% customer satisfaction" width="100%"></picture></a></td></tr></table>
 
-> Every project has two live dashboards: a sample with filters, and a try-it-yourself version where you change the rules and the numbers recalculate. All repositories use made-up sample data. No client or employer data is shared.
-
-## Tools
-
-<p><img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"> <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge" alt="Microsoft Excel"> <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Apps Script"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"> <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge" alt="Slack"> <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"> <img src="https://img.shields.io/badge/Apify-97CE4C?style=for-the-badge" alt="Apify"> <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva"></p>
-
-**Spreadsheet skills:** QUERY · FILTER · LAMBDA · SUMIF / COUNTIFS · VLOOKUP · Pivot Tables · Macros · Data validation · Conditional formatting
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dash/tools-dark.svg"><img src="assets/dash/tools-light.svg" alt="Toolkit: Google Sheets, Excel, Apps Script, Python, Pandas, Google Colab, Slack and more" width="100%"></picture>
 
 ## Certifications and awards
 
